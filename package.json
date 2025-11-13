@@ -1,0 +1,26 @@
+{
+  "name": "smartcare-ai-backend",
+  "version": "1.0.0",
+  "description": "Backend server for SmartCare AI health and wellness application",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["health", "ai", "wellness", "express"],
+  "author": "SmartCare AI",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.3.4",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.3",
+    "multer": "^1.4.5-lts.1",
+    "pdfkit": "^0.13.0",
+    "firebase-admin": "^11.5.0"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.20"
+  }
+}
